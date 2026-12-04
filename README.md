@@ -11,7 +11,3 @@ To show how I work, I build independent case studies in planning, sourcing, anal
 
 ### 📫 Contact
 - LinkedIn: [linkedin.com/in/nikolaus-utash](https://www.linkedin.com/in/nikolaus-utash)
-
-- Los Angeles, CA
-
-
