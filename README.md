@@ -1,7 +1,6 @@
 ## Hi, I'm Niko
 
-**I'm looking for my next role in these areas: supply chain, strategic finance, business analytics and management consulting** | Los Angeles, CA
-
+**I'm looking for my next role in these areas: supply chain, strategic finance, business analytics and management consulting**
 To show how I work, I build independent case studies in planning, sourcing, analytics, and finance. Each project includes the assumptions, the model, and a short written recommendation you can download.
 
 ### 🔗 Portfolio
@@ -9,5 +8,7 @@ To show how I work, I build independent case studies in planning, sourcing, anal
 
 ### 📫 Contact
 - LinkedIn: [linkedin.com/in/nikolaus-utash](https://www.linkedin.com/in/nikolaus-utash)
+
+- Los Angeles, CA
 
 *All projects use synthetic or public data and are labeled as practice cases.*
