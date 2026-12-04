@@ -7,9 +7,11 @@ To show how I work, I build independent case studies in planning, sourcing, anal
 ### 🔗 Portfolio
 **[nikoutash.github.io](https://nikoutash.github.io)**: project write-ups, workbooks, and PDF briefs
 
+*All projects use synthetic or public data and are labeled as practice cases.*
+
 ### 📫 Contact
 - LinkedIn: [linkedin.com/in/nikolaus-utash](https://www.linkedin.com/in/nikolaus-utash)
 
 - Los Angeles, CA
 
-*All projects use synthetic or public data and are labeled as practice cases.*
+
